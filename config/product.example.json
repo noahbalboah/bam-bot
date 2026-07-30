@@ -1,0 +1,6 @@
+{
+  "name": "Example product",
+  "buyit": "YOUR_BUYIT_CODE",
+  "qty": 2,
+  "comment": "buyit comes from: https://www.booksamillion.com/cart?action=add&buyit=YOUR_BUYIT_CODE"
+}

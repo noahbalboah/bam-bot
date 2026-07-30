@@ -1,0 +1,21 @@
+{
+  "name": "bam-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Books-A-Million guest checkout bot (buyit → cart qty 2 → checkout)",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/checkout.ts",
+    "dry": "tsx src/checkout.ts",
+    "real": "tsx src/checkout.ts --real",
+    "checkout": "tsx src/checkout.ts"
+  },
+  "dependencies": {
+    "playwright": "1.52.0"
+  },
+  "devDependencies": {
+    "tsx": "4.19.3",
+    "typescript": "5.8.3",
+    "@types/node": "22.13.10"
+  }
+}

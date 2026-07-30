@@ -1,0 +1,12 @@
+node_modules/
+dist/
+recordings/
+.profile/
+config/product.json
+config/secrets.json
+secrets.json
+.bam.local.json
+*.local.json
+.env
+.env.*
+.DS_Store
